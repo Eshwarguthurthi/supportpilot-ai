@@ -1,0 +1,13 @@
+services:
+  supportpilot:
+    build: .
+    ports: ["127.0.0.1:8000:8000"]
+    environment:
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      SUPPORTPILOT_LLM: ${SUPPORTPILOT_LLM:-auto}
+      SUPPORTPILOT_DEMO_DATA: ${SUPPORTPILOT_DEMO_DATA:-1}
+      SUPPORTPILOT_SECURE_COOKIES: ${SUPPORTPILOT_SECURE_COOKIES:-0}
+    volumes: ["data:/data"]
+    restart: unless-stopped
+volumes:
+  data:

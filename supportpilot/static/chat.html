@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SupportPilot</title><link rel="stylesheet" href="/static/style.css">
+<script type="module" src="/static/chat.js"></script>
+</head>
+<body class="chat">
+<header>
+  <h1>SupportPilot</h1><span id="mode" class="muted"></span><span class="spacer"></span>
+  <button id="toggle" aria-expanded="false" aria-controls="side">Orders and chats</button>
+  <span id="who" class="muted"></span><button id="signout">Sign out</button>
+</header>
+<div class="layout">
+  <aside id="side">
+    <button id="new" class="primary">New chat</button>
+    <h2>Your chats</h2><div id="chats"></div>
+    <h2>Your orders</h2><div id="orders"></div>
+  </aside>
+  <div class="thread">
+    <main id="scroll"><div class="column">
+      <div id="empty"><p>Ask about an order, a refund or our policies.</p><div class="starters" id="starters"></div></div>
+      <div id="log" aria-live="polite"></div>
+      <div id="waiting" class="notice" hidden>A team member is reviewing your refund. Their decision will appear here. For anything else, start a new chat.</div>
+      <p id="error" class="error" role="alert"></p>
+    </div></main>
+    <div class="composer"><form id="form" class="column">
+      <input id="text" aria-label="Message" placeholder="Write a message" maxlength="2000" autocomplete="off" required>
+      <button class="primary" id="send">Send</button>
+    </form></div>
+  </div>
+</div>
+</body></html>

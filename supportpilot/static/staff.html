@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SupportPilot staff</title><link rel="stylesheet" href="/static/style.css">
+<script type="module" src="/static/staff.js"></script>
+</head>
+<body class="staff">
+<header><h1>SupportPilot staff</h1><span class="spacer"></span><span id="who" class="muted"></span><button id="refresh">Refresh</button><button id="signout">Sign out</button></header>
+<main>
+  <nav id="tabs" role="tablist">
+    <button role="tab" id="tab-queue" aria-controls="queue">To do</button>
+    <button role="tab" id="tab-history" aria-controls="history">History</button>
+    <button role="tab" id="tab-audit" aria-controls="audit" hidden>Audit log</button>
+  </nav>
+  <p id="error" class="error" role="alert"></p>
+  <div id="queue" role="tabpanel" aria-labelledby="tab-queue">
+    <section><h2>Refunds</h2><div id="refunds"></div></section>
+    <section><h2>Tickets</h2><div id="tickets"></div></section>
+  </div>
+  <div id="history" role="tabpanel" aria-labelledby="tab-history" hidden>
+    <section><h2>Last 30 days</h2><div id="summary"></div></section>
+    <section><h2>Decided refunds</h2><div id="decided"></div></section>
+    <section><h2>Closed tickets</h2><div id="closed"></div></section>
+  </div>
+  <div id="audit" role="tabpanel" aria-labelledby="tab-audit" hidden>
+    <section><h2>Audit log <span id="chain" class="tag"></span></h2><div id="entries"></div></section>
+  </div>
+</main>
+<dialog id="chat" aria-labelledby="chat-title"><div class="top"><h2 id="chat-title">Customer chat</h2><button id="close">Close</button></div><div id="chat-log"></div></dialog>
+</body></html>

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in to SupportPilot</title><link rel="stylesheet" href="/static/style.css">
+<script type="module" src="/static/login.js"></script>
+</head>
+<body class="login">
+<main>
+  <h1>SupportPilot</h1>
+  <form id="form">
+    <label>Email<input id="email" type="email" required autocomplete="username"></label>
+    <label>Password<input id="password" type="password" required autocomplete="current-password"></label>
+    <button class="primary" id="submit">Sign in</button>
+    <p id="error" class="error" role="alert"></p>
+  </form>
+  <div id="demo" hidden>
+    <h2>Sample accounts</h2>
+    <p class="muted">This is a demo with made-up data. Choose an account to look around.</p>
+    <div id="accounts"></div>
+  </div>
+</main>
+</body></html>
